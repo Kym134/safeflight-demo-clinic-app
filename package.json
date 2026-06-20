@@ -1,0 +1,10 @@
+{
+  "name": "clinic-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic non-compliant clinic app fixture for SafeFlight golden tests.",
+  "dependencies": {
+    "lodash": "4.17.15",
+    "openai": "4.0.0"
+  }
+}
